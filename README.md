@@ -50,3 +50,9 @@ To publish this map:
 6. After GitHub Pages finishes publishing, the map will be available at the Pages URL.
 
 Prepared on 2026-05-07.
+
+## Validation and interpretation — December 18, 2026
+
+All 56 CSV observations match the embedded map data. Pearson correlations were independently recomputed from the CSV: 2008 homicide/prison population 0.601073; 2023 homicide/prison population 0.910771; 2023 rape/sexual violence 0.985607; 2023 rape/sexual assault 0.977469. All match the published three-decimal values. No original values were changed. Independent comparison with the current Eurostat API remains pending; the attempted retrieval was unsuccessful. The original source extraction and its status flags should be retained for reproducibility.
+
+Eurostat's [sexual violence definition](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Sexual_violence) includes rape and sexual assault. The rape/sexual violence correlation is a part-whole correlation and cannot establish an independent relationship. All four comparisons use raw counts across eight selected countries; population size, national offence definitions, recording and reporting practices may affect the correlations. See [Eurostat's comparability guidance](https://ec.europa.eu/eurostat/web/crime/information-data). The results are exploratory and do not establish causation. No new model, rate standardization, or data update has been introduced.
